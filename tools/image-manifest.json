@@ -1,0 +1,432 @@
+{
+  "assets/images/about/about-hero.webp": {
+    "alt": "",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/11519974/",
+    "h": 800,
+    "is_demonstration": true,
+    "page": "About Us",
+    "ratio": 1.75,
+    "w": 1400
+  },
+  "assets/images/about/about-reading.webp": {
+    "alt": "A teacher sitting with four pupils at a classroom table during a craft lesson.",
+    "demo_licence": "Supplied by the client for this build",
+    "demo_source": "Client-supplied photograph (sur mount foundation for holistic growth.png)",
+    "h": 462,
+    "is_demonstration": true,
+    "page": "Home",
+    "ratio": 2.6,
+    "w": 1200
+  },
+  "assets/images/about/philosophy.webp": {
+    "alt": "Children exploring a book together in a bright learning space.",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/4894718/",
+    "h": 700,
+    "is_demonstration": true,
+    "page": "About Us",
+    "ratio": 1.286,
+    "w": 900
+  },
+  "assets/images/about/principal.webp": {
+    "alt": "The Principal of Sur Mount Global School, standing with arms folded.",
+    "demo_licence": "Supplied by the client for this build",
+    "demo_source": "Client-supplied photograph (Sur mount principal.png)",
+    "h": 1200,
+    "is_demonstration": false,
+    "page": "Home / About Us",
+    "ratio": 0.75,
+    "w": 900
+  },
+  "assets/images/about/vision.webp": {
+    "alt": "A child looking towards an open horizon, representing curiosity and possibility.",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/14075587/",
+    "h": 640,
+    "is_demonstration": true,
+    "page": "About Us",
+    "ratio": 1.25,
+    "w": 800
+  },
+  "assets/images/academics/academics-hero.webp": {
+    "alt": "",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/33745692/",
+    "h": 800,
+    "is_demonstration": true,
+    "page": "Academics",
+    "ratio": 1.75,
+    "w": 1400
+  },
+  "assets/images/academics/assessment.webp": {
+    "alt": "Abstract composition representing assessment and student progress.",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/33984195/",
+    "h": 700,
+    "is_demonstration": true,
+    "page": "Academics",
+    "ratio": 1.286,
+    "w": 900
+  },
+  "assets/images/academics/conceptual.webp": {
+    "alt": "Abstract composition representing structured conceptual learning.",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/18012458/",
+    "h": 700,
+    "is_demonstration": true,
+    "page": "Academics",
+    "ratio": 1.286,
+    "w": 900
+  },
+  "assets/images/academics/experiential.webp": {
+    "alt": "Children engaged in hands-on experiential learning.",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/7415985/",
+    "h": 700,
+    "is_demonstration": true,
+    "page": "Academics",
+    "ratio": 1.286,
+    "w": 900
+  },
+  "assets/images/academics/program-early.webp": {
+    "alt": "An Early Learning class at a shapes lesson, with the teacher holding up a yellow triangle.",
+    "demo_licence": "Supplied by the client for this build",
+    "demo_source": "Client-supplied photograph (sur mount preprimay.png)",
+    "h": 600,
+    "is_demonstration": true,
+    "page": "Home / Academics",
+    "ratio": 1.5,
+    "w": 900
+  },
+  "assets/images/academics/program-primary.webp": {
+    "alt": "A primary class writing at their desks while the teacher helps a pupil.",
+    "demo_licence": "Supplied by the client for this build",
+    "demo_source": "Client-supplied photograph (sur mount primary.png)",
+    "h": 600,
+    "is_demonstration": true,
+    "page": "Home / Academics",
+    "ratio": 1.5,
+    "w": 900
+  },
+  "assets/images/academics/program-secondary.webp": {
+    "alt": "Secondary pupils gathered round a teacher assembling an electrical circuit in a science lesson.",
+    "demo_licence": "Supplied by the client for this build",
+    "demo_source": "Client-supplied photograph (sur mount secondary.png)",
+    "h": 600,
+    "is_demonstration": true,
+    "page": "Home / Academics",
+    "ratio": 1.5,
+    "w": 900
+  },
+  "assets/images/hero/hero1.webp": {
+    "alt": "Pupils of Sur Mount Global School at football, painting, dance, reading and classwork, arranged around an open book.",
+    "demo_licence": "Supplied by the client for this build",
+    "demo_source": "Client-supplied artwork (sur mount hero1.png), normalised by tools/hero_photos.py",
+    "h": 887,
+    "is_demonstration": true,
+    "page": "Home",
+    "ratio": 2.0,
+    "w": 1774
+  },
+  "assets/images/hero/hero2.webp": {
+    "alt": "The school building with a family at the gate, and pupils at a science bench, a shapes lesson, the computer lab, football and a microscope.",
+    "demo_licence": "Supplied by the client for this build",
+    "demo_source": "Client-supplied artwork (sur mount hero3.png), normalised by tools/hero_photos.py",
+    "h": 887,
+    "is_demonstration": true,
+    "page": "Home",
+    "ratio": 2.0,
+    "w": 1774
+  },
+  "assets/images/hero/hero3.webp": {
+    "alt": "The school building, with a teacher at the whiteboard, pupils on the swings, the computer lab, a painting lesson and the library.",
+    "demo_licence": "Supplied by the client for this build",
+    "demo_source": "Client-supplied artwork (sur mount hero2.png), normalised by tools/hero_photos.py",
+    "h": 887,
+    "is_demonstration": true,
+    "page": "Home",
+    "ratio": 2.0,
+    "w": 1774
+  },
+  "assets/images/news/featured.webp": {
+    "alt": "Placeholder image reserved for the featured announcement.",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/38272986/",
+    "h": 760,
+    "is_demonstration": true,
+    "page": "News",
+    "ratio": 1.579,
+    "w": 1200
+  },
+  "assets/images/news/news-01.webp": {
+    "alt": "School news photograph",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/14075582/",
+    "h": 500,
+    "is_demonstration": true,
+    "page": "News",
+    "ratio": 1.6,
+    "w": 800
+  },
+  "assets/images/news/news-02.webp": {
+    "alt": "School news photograph",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/34011830/",
+    "h": 500,
+    "is_demonstration": true,
+    "page": "News",
+    "ratio": 1.6,
+    "w": 800
+  },
+  "assets/images/news/news-03.webp": {
+    "alt": "School news photograph",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/5909583/",
+    "h": 500,
+    "is_demonstration": true,
+    "page": "News",
+    "ratio": 1.6,
+    "w": 800
+  },
+  "assets/images/news/news-04.webp": {
+    "alt": "School news photograph",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/15469318/",
+    "h": 500,
+    "is_demonstration": true,
+    "page": "News",
+    "ratio": 1.6,
+    "w": 800
+  },
+  "assets/images/news/news-05.webp": {
+    "alt": "School news photograph",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/11344317/",
+    "h": 500,
+    "is_demonstration": true,
+    "page": "News",
+    "ratio": 1.6,
+    "w": 800
+  },
+  "assets/images/news/news-06.webp": {
+    "alt": "School news photograph",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/40479594/",
+    "h": 500,
+    "is_demonstration": true,
+    "page": "News",
+    "ratio": 1.6,
+    "w": 800
+  },
+  "assets/images/news/news-hero.webp": {
+    "alt": "",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/11344271/",
+    "h": 800,
+    "is_demonstration": true,
+    "page": "News",
+    "ratio": 1.75,
+    "w": 1400
+  },
+  "assets/images/school-life/celebrations.webp": {
+    "alt": "Abstract composition representing school celebrations and events.",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/38272986/",
+    "h": 700,
+    "is_demonstration": true,
+    "page": "School Life",
+    "ratio": 1.286,
+    "w": 900
+  },
+  "assets/images/school-life/gallery-01.webp": {
+    "alt": "Placeholder: student activity photograph to be supplied by the school",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/20556421/",
+    "h": 800,
+    "is_demonstration": true,
+    "page": "School Life",
+    "ratio": 1.5,
+    "w": 1200
+  },
+  "assets/images/school-life/gallery-02.webp": {
+    "alt": "Placeholder: classroom moment to be supplied by the school",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/18012464/",
+    "h": 800,
+    "is_demonstration": true,
+    "page": "School Life",
+    "ratio": 1.5,
+    "w": 1200
+  },
+  "assets/images/school-life/gallery-03.webp": {
+    "alt": "Placeholder: assembly photograph to be supplied by the school",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/11445247/",
+    "h": 800,
+    "is_demonstration": true,
+    "page": "School Life",
+    "ratio": 1.5,
+    "w": 1200
+  },
+  "assets/images/school-life/gallery-04.webp": {
+    "alt": "Placeholder: cultural performance photograph to be supplied by the school",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/40479594/",
+    "h": 800,
+    "is_demonstration": true,
+    "page": "School Life",
+    "ratio": 1.5,
+    "w": 1200
+  },
+  "assets/images/school-life/gallery-05.webp": {
+    "alt": "Placeholder: art and craft photograph to be supplied by the school",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/34011830/",
+    "h": 800,
+    "is_demonstration": true,
+    "page": "School Life",
+    "ratio": 1.5,
+    "w": 1200
+  },
+  "assets/images/school-life/gallery-06.webp": {
+    "alt": "Placeholder: sports photograph to be supplied by the school",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/5909583/",
+    "h": 800,
+    "is_demonstration": true,
+    "page": "School Life",
+    "ratio": 1.5,
+    "w": 1200
+  },
+  "assets/images/school-life/gallery-07.webp": {
+    "alt": "Placeholder: celebration photograph to be supplied by the school",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/38272986/",
+    "h": 800,
+    "is_demonstration": true,
+    "page": "School Life",
+    "ratio": 1.5,
+    "w": 1200
+  },
+  "assets/images/school-life/gallery-08.webp": {
+    "alt": "Placeholder: group activity photograph to be supplied by the school",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/10643450/",
+    "h": 800,
+    "is_demonstration": true,
+    "page": "School Life",
+    "ratio": 1.5,
+    "w": 1200
+  },
+  "assets/images/school-life/gallery-09.webp": {
+    "alt": "Placeholder: reading session photograph to be supplied by the school",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/16461275/",
+    "h": 800,
+    "is_demonstration": true,
+    "page": "School Life",
+    "ratio": 1.5,
+    "w": 1200
+  },
+  "assets/images/school-life/gallery-10.webp": {
+    "alt": "Placeholder: music session photograph to be supplied by the school",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/33130574/",
+    "h": 800,
+    "is_demonstration": true,
+    "page": "School Life",
+    "ratio": 1.5,
+    "w": 1200
+  },
+  "assets/images/school-life/gallery-11.webp": {
+    "alt": "Placeholder: outdoor activity photograph to be supplied by the school",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/11344317/",
+    "h": 800,
+    "is_demonstration": true,
+    "page": "School Life",
+    "ratio": 1.5,
+    "w": 1200
+  },
+  "assets/images/school-life/gallery-12.webp": {
+    "alt": "Placeholder: prize day photograph to be supplied by the school",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/15469318/",
+    "h": 800,
+    "is_demonstration": true,
+    "page": "School Life",
+    "ratio": 1.5,
+    "w": 1200
+  },
+  "assets/images/school-life/life-arts.webp": {
+    "alt": "A pupil writing at her desk during a creative writing class.",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/34011830/",
+    "h": 600,
+    "is_demonstration": true,
+    "page": "School Life",
+    "ratio": 1.2,
+    "w": 720
+  },
+  "assets/images/school-life/life-assembly.webp": {
+    "alt": "Pupils lined up in rows for the morning assembly.",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/11519974/",
+    "h": 600,
+    "is_demonstration": true,
+    "page": "School Life",
+    "ratio": 1.2,
+    "w": 720
+  },
+  "assets/images/school-life/life-cultural.webp": {
+    "alt": "Pupils performing a classical dance in school uniform.",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/40479594/",
+    "h": 600,
+    "is_demonstration": true,
+    "page": "School Life",
+    "ratio": 1.2,
+    "w": 720
+  },
+  "assets/images/school-life/life-sports.webp": {
+    "alt": "Pupils in sports kit standing together on the school field.",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/5909583/",
+    "h": 600,
+    "is_demonstration": true,
+    "page": "School Life",
+    "ratio": 1.2,
+    "w": 720
+  },
+  "assets/images/school-life/school-life-hero.webp": {
+    "alt": "",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/11344317/",
+    "h": 800,
+    "is_demonstration": true,
+    "page": "School Life",
+    "ratio": 1.75,
+    "w": 1400
+  },
+  "assets/images/shared/admissions-hero.webp": {
+    "alt": "",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/14075587/",
+    "h": 800,
+    "is_demonstration": true,
+    "page": "Shared",
+    "ratio": 1.75,
+    "w": 1400
+  },
+  "assets/images/shared/contact-hero.webp": {
+    "alt": "",
+    "demo_licence": "Pexels licence — free for commercial use, no attribution required",
+    "demo_source": "https://www.pexels.com/photo/11445247/",
+    "h": 800,
+    "is_demonstration": true,
+    "page": "Shared",
+    "ratio": 1.75,
+    "w": 1400
+  }
+}

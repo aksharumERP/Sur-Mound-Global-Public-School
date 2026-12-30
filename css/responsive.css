@@ -1,0 +1,1146 @@
+/* ==========================================================================
+   Sur Mount Global School — Responsive Layer
+   Aksharum
+   --------------------------------------------------------------------------
+   Breakpoints verified at 1920 / 1440 / 1280 / 1024 / 900 / 768 / 600 / 430 / 375
+   The mobile layout is designed on its own terms — it is not a squeezed
+   desktop page. The semicircular glass window and its slideshow are
+   preserved at every width.
+   ========================================================================== */
+
+/* ==========================================================================
+   LARGE DESKTOP — 1920px and up
+   ========================================================================== */
+/* The approved design lets the headline wrap naturally inside its column.
+   Nothing here may force it onto one line. */
+
+@media (min-width: 1600px) {
+  :root {
+    --container: 1380px;
+  }
+}
+
+/* ==========================================================================
+   1440px and below
+   ========================================================================== */
+/* ==========================================================================
+   1280px and below — tighten the navigation
+   ========================================================================== */
+@media (max-width: 1280px) {
+  .nav {
+    gap: 0.5rem;
+  }
+
+  .nav__link {
+    font-size: 0.875rem;
+  }
+
+  .brand__name {
+    font-size: 1.1875rem;
+  }
+}
+
+/* ==========================================================================
+   1120px and below — collapse to the mobile drawer
+   ========================================================================== */
+@media (max-width: 1120px) {
+  :root {
+    --header-h: 98px;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  /* Slide-in drawer */
+  .navbar__menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: min(88vw, 380px);
+    margin-left: 0;
+    z-index: 99;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 0;
+    padding: 0 0 2rem;
+    background: var(--ivory);
+    border-left: 1px solid var(--blue-line);
+    box-shadow: -24px 0 60px -30px rgba(23, 59, 99, 0.45);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    translate: 100% 0;
+    visibility: hidden;
+    transition: translate var(--t-mid) var(--ease-out),
+      visibility var(--t-mid) var(--ease-out);
+  }
+
+  body.nav-open .navbar__menu {
+    translate: 0 0;
+    visibility: visible;
+  }
+
+  .navbar__menu-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.375rem 1.5rem;
+    background: var(--blue);
+    color: var(--text-on-dark);
+  }
+
+  .navbar__menu-head span {
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--amber);
+  }
+
+  .navbar__menu-close {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    border: 1px solid var(--ivory-24);
+    color: var(--text-on-dark);
+    transition: background-color var(--t-fast) var(--ease);
+  }
+
+  .navbar__menu-close:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 0.75rem 0;
+  }
+
+  .nav__link {
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    border-bottom: 1px solid rgba(23, 59, 99, 0.08);
+  }
+
+  /* The copper underline becomes a left marker in the drawer */
+  .nav__link::after {
+    left: 0;
+    right: auto;
+    top: 50%;
+    bottom: auto;
+    translate: 0 -50%;
+    width: 3px;
+    height: 56%;
+    border-radius: 0 3px 3px 0;
+    transform-origin: center top;
+  }
+
+  .nav__link:hover::after,
+  .nav__link[aria-current="page"]::after {
+    transform: scaleY(1);
+  }
+
+  .navbar__cta {
+    margin: 1.25rem 1.5rem 0;
+  }
+
+  .navbar__inner {
+    min-height: 82px;
+  }
+}
+
+/* ==========================================================================
+   1024px and below — tablet landscape
+   ========================================================================== */
+@media (max-width: 1024px) {
+  :root {
+    --fs-body: 1rem;
+  }
+
+  /* About + editorial rows stack */
+  .about__grid,
+  .editorial,
+  .contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .editorial--flip .editorial__media {
+    order: 0;
+  }
+
+  .about__text,
+  .hero__text {
+    max-width: none;
+  }
+
+  .about__figure {
+    max-width: 34rem;
+    margin-inline: auto;
+  }
+
+  /* Programs: 3 -> keep 3 on tablet landscape but tighten */
+  .programs__grid {
+    gap: 1.125rem;
+  }
+
+  .program-card__body {
+    padding: 1.25rem 1.25rem 1.375rem;
+  }
+
+  .program-card__body h3 {
+    font-size: 1.1875rem;
+  }
+
+  /* Change 06, two across. Each row keeps the composition's rule: a
+     straight outer edge on the left of its first panel and on the right of
+     its last, with one diagonal between them. */
+  .life__panels {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: clamp(0.75rem, 0.4rem + 1vw, 1.125rem);
+  }
+
+  .life__panels > li:nth-child(odd) .life-panel,
+  .life__panels > li:first-child .life-panel {
+    clip-path: url(#lifeRowFirst);
+  }
+
+  .life__panels > li:nth-child(even) .life-panel,
+  .life__panels > li:last-child .life-panel {
+    clip-path: url(#lifeRowLast);
+  }
+
+  /* Admissions banner becomes two rows */
+  .adm-banner {
+    grid-template-columns: minmax(0, 32fr) minmax(0, 68fr);
+    padding-right: 0;
+  }
+
+  .adm-banner__body {
+    padding: clamp(1.5rem, 1rem + 2vw, 2.25rem) clamp(1.5rem, 1rem + 2vw, 2.25rem)
+      0 0;
+  }
+
+  .adm-banner__action {
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+    padding: 0 clamp(1.5rem, 1rem + 2vw, 2.25rem)
+      clamp(1.5rem, 1rem + 2vw, 2.25rem);
+  }
+
+  /* News + notices stack */
+  .news-notice__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Gallery columns */
+  .gallery {
+    columns: 3;
+  }
+
+  /* Steps */
+  .steps--4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .card-grid--4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .featured,
+  .message-block {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .message-block__media,
+  .featured__media {
+    min-height: 260px;
+    aspect-ratio: 16 / 7;
+  }
+
+  .message-block__body {
+    padding: clamp(1.5rem, 1rem + 2vw, 2.5rem);
+  }
+
+  .site-footer__top {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .site-footer__top > :first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ==========================================================================
+   900px and below
+   ========================================================================== */
+@media (max-width: 900px) {
+  /* Values: 4 -> 2 x 2 */
+  .values__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem 0;
+  }
+
+  .values__item {
+    padding: 0.875rem clamp(0.75rem, 0.4rem + 1vw, 1.25rem);
+  }
+
+  .values__item + .values__item::before {
+    display: none;
+  }
+
+  .values__item:nth-child(even)::before {
+    display: block;
+    height: 60%;
+  }
+
+  .values__item:nth-child(n + 3) {
+    border-top: 1px solid var(--blue-line);
+    padding-top: 1.125rem;
+  }
+
+  /* Programs: 3 -> 1 wide, media-beside-body cards read better than squeezed */
+  .programs__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+    max-width: 34rem;
+    margin-inline: auto;
+  }
+
+  .program-card__media {
+    aspect-ratio: 16 / 9;
+  }
+
+  .news-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .card-grid--3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ==========================================================================
+   768px and below — tablet portrait / large phone
+   ========================================================================== */
+@media (max-width: 768px) {
+  :root {
+    --header-h: 88px;
+  }
+  .brand__mark {
+    width: auto;
+    height: 58px;
+  }
+
+  .brand__name {
+    font-size: 1.0625rem;
+  }
+
+  .brand__motto {
+    font-size: 0.625rem;
+    letter-spacing: 0.14em;
+  }
+
+  .navbar__inner {
+    min-height: 74px;
+  }
+
+  /* Narrower columns: ease the slant so the diagonals stay graceful. */
+  .life__panels {
+    --slant: 12%;
+    --overhang: 6%;
+  }
+
+  .life__panels > li {
+    aspect-ratio: 1 / 1.05;
+  }
+
+  .life-panel__caption {
+    padding: 0.875rem 7% 1rem 9%;
+  }
+
+  .life-panel__icon {
+    width: 28px;
+    height: 28px;
+    margin-bottom: 0.5rem;
+  }
+
+  .life-panel__caption h3 {
+    font-size: 1.0625rem;
+  }
+
+  .life-panel__caption p {
+    font-size: 0.8125rem;
+  }
+
+  /* Admissions banner: single column */
+  .adm-banner {
+    grid-template-columns: minmax(0, 1fr);
+    text-align: left;
+  }
+
+  .adm-banner__media {
+    min-height: 0;
+    aspect-ratio: 16 / 7;
+  }
+
+  .adm-banner__body {
+    padding: 1.5rem 1.5rem 0;
+  }
+
+  .adm-banner__action {
+    padding: 0 1.5rem 1.75rem;
+  }
+
+  .adm-banner__action .btn {
+    width: 100%;
+  }
+
+  /* The two news/notice panels stack, each full width. */
+  .news-notice__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .news-grid,
+  .card-grid--2,
+  .card-grid--3,
+  .card-grid--4 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .steps--4 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Forms single column */
+  .form-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .gallery {
+    columns: 2;
+    column-gap: 10px;
+  }
+
+  .gallery__item {
+    margin-bottom: 10px;
+  }
+
+  /* The swept mask is a desktop composition; on narrow screens the
+     photograph reverts to a clean landscape crop. */
+  .about__photo {
+    clip-path: none;
+    border-radius: var(--r-lg);
+    aspect-ratio: 16 / 10;
+  }
+
+  .message-block__body {
+    padding: 1.5rem;
+  }
+
+  .map-shell iframe {
+    height: 320px;
+  }
+
+  .site-footer__top {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.25rem;
+  }
+
+  .site-footer__bottom {
+    justify-content: flex-start;
+  }
+
+  .lightbox__btn--prev {
+    left: 0.5rem;
+  }
+
+  .lightbox__btn--next {
+    right: 0.5rem;
+  }
+
+  .lightbox__img {
+    max-height: 66vh;
+  }
+}
+
+/* ==========================================================================
+   600px and below
+   ========================================================================== */
+@media (max-width: 600px) {
+  .section__head {
+    margin-bottom: var(--space-lg);
+  }
+
+  /* Values become a clean two-up stack with centred icons */
+  .values__item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+    text-align: left;
+  }
+
+  .values__icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .values__label {
+    font-size: 0.9375rem;
+  }
+
+  /* Buttons: full width and comfortably tappable */
+  .hero .btn-row .btn,
+  .cta-strip .btn-row .btn {
+    width: 100%;
+  }
+
+  .btn {
+    min-height: 48px;
+    padding: 0.9375rem 1.5rem;
+  }
+
+  .btn--sm {
+    min-height: 42px;
+  }
+
+  .panel__head {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .filter-bar {
+    gap: 0.4375rem;
+  }
+
+  .filter-btn {
+    padding: 0.5rem 0.9375rem;
+    font-size: 0.8125rem;
+    min-height: 40px;
+  }
+  .faq__trigger {
+    font-size: 1rem;
+    padding: 1rem 1.125rem;
+  }
+
+  .faq__panel p {
+    padding: 0 1.125rem 1.125rem;
+  }
+
+  .form-shell {
+    padding: 1.375rem 1.25rem;
+  }
+
+  .map-foot {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .map-foot .btn {
+    width: 100%;
+  }
+}
+
+/* ==========================================================================
+   430px and below — modern large phones
+   ========================================================================== */
+@media (max-width: 430px) {
+  :root {
+    --header-h: 80px;
+    --gutter: 1.125rem;
+  }
+  .brand {
+    gap: 0.625rem;
+  }
+
+  .brand__mark {
+    width: auto;
+    height: 50px;
+  }
+
+  /* The name stays on its two intended lines, Sur Mount / Global School. A
+     width cap here would wrap "Global School" onto a third line. */
+  .brand__name {
+    font-size: 0.9375rem;
+    white-space: nowrap;
+    line-height: 1.2;
+  }
+
+  .brand__motto {
+    font-size: 0.5625rem;
+    white-space: nowrap;
+  }
+
+  .navbar__inner {
+    min-height: 66px;
+  }
+
+  /* Change 06 on a phone: the same composition turned through ninety
+     degrees. The first panel's top edge and the last panel's bottom edge
+     are straight; the boundaries between them are parallel diagonals. */
+  .life__panels {
+    --slant: 16%;
+    --overhang: 8%;
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0;
+  }
+
+  .life__panels > li {
+    aspect-ratio: 1.6 / 1;
+  }
+
+  .life-panel,
+  .life__panels > li:first-child .life-panel,
+  .life__panels > li:last-child .life-panel,
+  .life__panels > li:nth-child(odd) .life-panel,
+  .life__panels > li:nth-child(even) .life-panel {
+    top: calc(-1 * var(--overhang));
+    bottom: calc(-1 * var(--overhang));
+    left: 0;
+    right: 0;
+    clip-path: url(#lifeColMid);
+  }
+
+  .life__panels > li:first-child .life-panel {
+    clip-path: url(#lifeColFirst);
+  }
+
+  .life__panels > li:last-child .life-panel {
+    clip-path: url(#lifeColLast);
+  }
+
+  .life-panel__caption {
+    padding: 0.875rem 1.25rem 1.5rem;
+  }
+
+  .news-duo {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .gallery {
+    columns: 1;
+  }
+
+  .step {
+    padding: 2rem 1.25rem 1.375rem;
+  }
+
+  .value-card,
+  .contact-card {
+    padding: 1.25rem;
+  }
+
+  .contact-card {
+    flex-direction: column;
+    gap: 0.875rem;
+  }
+
+  .lightbox__btn {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+/* ==========================================================================
+   375px and below — small phones
+   ========================================================================== */
+@media (max-width: 375px) {
+  :root {
+    --gutter: 1rem;
+  }
+
+  .brand__mark {
+    width: auto;
+    height: 44px;
+  }
+
+  .brand__name {
+    font-size: 0.875rem;
+  }
+
+  .btn {
+    font-size: 0.875rem;
+    padding-inline: 1.125rem;
+  }
+
+  .program-card__body {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.875rem;
+  }
+}
+
+/* ==========================================================================
+   HOVER-CAPABILITY GUARDS
+   On touch devices, hover-only affordances are shown by default.
+   ========================================================================== */
+@media (hover: none) {
+  .gallery__zoom {
+    opacity: 1;
+    translate: 0 0;
+  }
+
+
+  .program-card:hover,
+  .news-card:hover,
+  .value-card:hover,
+  .step:hover,
+  .contact-card:hover,
+  .news-duo__card:hover {
+    transform: none;
+  }
+}
+
+/* ==========================================================================
+   REFINEMENT LAYER — components introduced with the approved reference
+   (sticky news tab, two-card news panel, swept About photograph, the
+   four-line hero headline). Declared last so they win inside their ranges.
+   ========================================================================== */
+
+/* --- The headline's hard line breaks are a desktop composition. Below the
+       two-column hero they would produce a very narrow ragged column, so the
+       breaks are suppressed and the text wraps to its container. --- */
+@media (max-width: 1024px) {
+  .hero__title br {
+    display: none;
+  }
+
+  .hero__title {
+    max-width: 18ch;
+  }
+
+  .hero__content {
+    text-align: center;
+  }
+
+  .hero__content .eyebrow,
+  .hero__text {
+    margin-inline: auto;
+  }
+
+  .hero__actions {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 1120px) {
+  /* The sticky tab must never sit under the drawer toggle or over content. */
+  .news-tab {
+    font-size: 0.75rem;
+    padding: 0.625rem 0.4375rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .adm-banner {
+    grid-template-columns: minmax(0, 1fr);
+    padding-right: 0;
+    text-align: center;
+  }
+
+  .adm-banner__media {
+    min-height: 140px;
+  }
+
+  .adm-banner__media::after {
+    background: linear-gradient(
+      0deg,
+      var(--blue) 2%,
+      rgba(13, 37, 70, 0.35) 60%,
+      rgba(13, 37, 70, 0.25) 100%
+    );
+  }
+
+  .adm-banner__body {
+    padding-inline: var(--gutter);
+  }
+
+  .adm-banner__action {
+    justify-content: center;
+    padding-bottom: 1.5rem;
+  }
+
+  .values__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem 0;
+  }
+
+  .values__item:nth-child(odd)::before {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  /* A label would eat the viewport edge; the icon alone still reads. */
+  .news-tab__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+
+  .news-tab {
+    padding: 0.625rem 0.5rem;
+    border-radius: var(--r-sm) 0 0 var(--r-sm);
+  }
+
+  .news-tab svg {
+    rotate: 0deg;
+  }
+
+  .footer-nav__cols {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .news-duo {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .values__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Single column: the vertical dividers become one clean rule per row. */
+  .values__item::before {
+    display: none !important;
+  }
+
+  .values__item + .values__item {
+    border-top: 1px solid var(--blue-line);
+    padding-top: 0.9375rem;
+  }
+
+  .site-footer__top {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Keep the tab clear of thumb reach at the screen edge. */
+  .news-tab {
+    top: auto;
+    bottom: 1rem;
+    translate: 0 0;
+  }
+}
+
+/* ==========================================================================
+   NEW SECTIONS — STATISTICS, PRINCIPAL'S MESSAGE, ADMISSIONS BAND
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .principal__grid {
+    gap: clamp(1.25rem, 0.8rem + 1.6vw, 2rem);
+  }
+
+  .principal__figure::before {
+    translate: 10px 10px;
+  }
+}
+
+@media (max-width: 900px) {
+  /* Change 08 — on narrow screens the order becomes: section label, heading,
+     portrait, designation, message, link. display:contents lets the text
+     block's children take part in the grid so they can be reordered around
+     the portrait. */
+  .principal__grid {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    text-align: center;
+  }
+
+  .principal__body {
+    display: contents;
+  }
+
+  .principal__body .eyebrow {
+    order: 1;
+  }
+
+  .principal__body h2 {
+    order: 2;
+    margin-bottom: 0.25rem;
+  }
+
+  .principal__figure {
+    order: 3;
+    width: min(100%, 320px);
+  }
+
+  .principal__quote {
+    order: 4;
+  }
+
+  .principal__rule {
+    order: 5;
+    margin-inline: auto;
+  }
+
+  .principal__message {
+    order: 6;
+    text-align: left;
+  }
+
+  .principal__link {
+    order: 7;
+  }
+
+  /* The admissions band keeps its one-line form as long as it fits; below
+     this it centres on two rows, still full-bleed and still flush to the
+     footer. */
+  .adm-band__inner {
+    flex-direction: column;
+    gap: 0.875rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  /* Three statistics stay side by side — they read as one strip, not cards —
+     but the type steps down so nothing wraps awkwardly. */
+  .stat {
+    padding-inline: 0.375rem;
+    gap: 0.3125rem;
+  }
+
+  .stat__icon svg {
+    width: 32px;
+  }
+
+  .stat__value {
+    font-size: 1.95rem;
+  }
+
+  .stat__label {
+    font-size: 0.6875rem;
+    line-height: 1.25;
+  }
+
+  .principal__quote {
+    font-size: 3.25rem;
+  }
+
+  .principal__figure::before {
+    translate: 8px 8px;
+  }
+}
+
+/* ==========================================================================
+   CHANGE 04 — the admission enquiry popup on small screens
+   ========================================================================== */
+@media (max-width: 600px) {
+  .enq {
+    /* Pinned to the bottom, like a sheet: the submit button then sits within
+       reach rather than halfway up a tall phone screen. */
+    align-items: flex-end;
+    padding: 0.5rem;
+  }
+
+  .enq__panel {
+    width: 100%;
+    max-height: calc(100vh - 1rem);
+    padding: 1.375rem 1.125rem 1.5rem;
+  }
+
+  .enq__title {
+    font-size: 1.375rem;
+    margin-right: 2.5rem;
+  }
+
+  .enq__intro {
+    font-size: 0.875rem;
+    margin-bottom: 1rem;
+  }
+
+  .enq__close {
+    top: 0.625rem;
+    right: 0.625rem;
+    width: 34px;
+    height: 34px;
+  }
+
+  /* Comfortably tappable, and never shorter than the 44px touch target. */
+  .enq__form .field input,
+  .enq__form .field select {
+    min-height: 46px;
+  }
+
+  /* Closer together on a phone, where the panel has a whole screen to fit. */
+  .enq__form .form-grid {
+    gap: 0.5rem 0.75rem;
+  }
+
+  .enq__form .field {
+    gap: 0.25rem;
+  }
+}
+
+@supports (max-height: 100dvh) {
+  @media (max-width: 600px) {
+    .enq__panel {
+      max-height: calc(100dvh - 1rem);
+    }
+  }
+}
+
+@media (max-width: 375px) {
+  .stat__value {
+    font-size: 1.725rem;
+  }
+
+  .stat__label {
+    font-size: 0.625rem;
+  }
+}
+
+/* ==========================================================================
+   HERO — the full-width background slideshow
+   --------------------------------------------------------------------------
+   On a wide screen the section holds the artwork's own 1774:887 ratio and the
+   headline sits over the ivory area the composition reserves on the left.
+
+   A narrow window cannot use that. The hero's height is fixed at half its
+   width, so as the window narrows the band shrinks while the words do not,
+   and by 1024px the buttons have reached the collage. From there down the two
+   separate — the words first, then the picture, cropped to its right-hand
+   side so the collage fills the strip instead of a band of empty ivory.
+   ========================================================================== */
+
+/* The hard line breaks are a wide-screen composition. In a narrower column
+   they leave a ragged edge, so below this the headline wraps on its own. */
+@media (max-width: 1280px) {
+  .hero__title br {
+    display: none;
+  }
+
+  .hero__title {
+    max-width: 14ch;
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero {
+    aspect-ratio: auto;
+    display: flex;
+    flex-direction: column;
+    padding-top: clamp(1.5rem, 1.1rem + 1.8vw, 2.5rem);
+  }
+
+  .hero__grid {
+    order: 1;
+    position: relative;
+    height: auto;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    text-align: center;
+    padding-bottom: clamp(1.5rem, 1.1rem + 1.8vw, 2.25rem);
+  }
+
+  .hero__content {
+    max-width: 38rem;
+  }
+
+  .hero__title {
+    max-width: none;
+  }
+
+  .hero__text {
+    max-width: 46ch;
+    margin-inline: auto;
+  }
+
+  .hero .eyebrow {
+    justify-content: center;
+  }
+
+  .hero .eyebrow::after {
+    content: "";
+    width: 2rem;
+    height: 1px;
+    background: currentColor;
+    opacity: 0.6;
+    flex: none;
+  }
+
+  .hero .btn-row {
+    justify-content: center;
+  }
+
+  /* The picture becomes a band of its own, cropped from the right so the
+     semicircle fills it rather than the reserved text area. */
+  .hero__media {
+    order: 2;
+    position: relative;
+    inset: auto;
+    width: 100%;
+    aspect-ratio: 5 / 3;
+  }
+
+  .hero__slide img {
+    object-position: 100% center;
+  }
+
+  .hero__arrow {
+    top: 50%;
+    width: 36px;
+    height: 36px;
+  }
+
+  .hero__arrow--prev {
+    left: 3.5%;
+  }
+
+  .hero__arrow--next {
+    right: 3.5%;
+  }
+
+  .hero__dots {
+    left: 50%;
+    bottom: 5%;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero__media {
+    aspect-ratio: 3 / 2;
+  }
+
+  .hero__arrow {
+    width: 32px;
+    height: 32px;
+  }
+
+  .hero__dot {
+    width: 8px;
+    height: 8px;
+  }
+
+  .hero__dot[aria-selected="true"] {
+    width: 22px;
+  }
+}
+
+/* A landscape phone: the artwork's own ratio is fine again, but the hero must
+   not take the whole screen. */
+@media (max-height: 520px) and (orientation: landscape) and (max-width: 1024px) {
+  .hero__media {
+    aspect-ratio: 12 / 5;
+  }
+}
+
+/* Touch devices show the arrows without waiting for a hover. */
+@media (hover: none) {
+  .hero__arrow {
+    opacity: 0.95;
+  }
+}
